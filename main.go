@@ -22,5 +22,5 @@ func main(){
 	app.Post("/orders/:id/payment", handlers.ConfirmPayment)
 	app.Get("/orders/:id", handlers.GetOrder)
 
-	app.Listen(":8080")
+	app.Listen(":3000")
 }
